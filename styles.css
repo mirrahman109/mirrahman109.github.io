@@ -42,7 +42,7 @@
 
 /* ================= BASE ================= */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { font-size: 118.75%; scroll-behavior: smooth; scroll-padding-top: 24px; }
+html { font-size: 103%; scroll-behavior: smooth; scroll-padding-top: 24px; }
 
 body {
   font-family: var(--sans);
@@ -113,7 +113,7 @@ a:hover .arrow { transform: translate(2px, -2px); }
 .photo__initials { display: grid; place-items: center; font-family: var(--display); font-size: 2.6rem; font-weight: 700; color: var(--accent); }
 
 .sidebar__name { font-size: 1.45rem; font-weight: 700; }
-.sidebar__role { font-size: .8rem; font-weight: 600; color: var(--accent); margin-top: .2rem; }
+.sidebar__role { font-size: .9rem; font-weight: 600; color: var(--accent); margin-top: .2rem; }
 .sidebar__affil { font-size: .82rem; color: var(--muted); line-height: 1.45; margin-top: .15rem; }
 
 .status {
