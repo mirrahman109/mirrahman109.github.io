@@ -198,14 +198,6 @@ window.PORTFOLIO = {
       links: [{ label: "Code", url: "https://github.com/mirrahman109/Assignment-and-Submission-Management-System" }],
     },
     {
-      title: "Bangla News Summarizer",
-      featured: true,
-      description:
-        "Bangla news summarization and sentiment analysis service built on transformer models and served through a containerised API.",
-      tags: ["Python", "FastAPI", "BanglaT5", "BanglaBERT", "Docker"],
-      links: [{ label: "Code", url: "https://github.com/mirrahman109/bangla-news-summarizer" }],
-    },
-    {
       title: "DiseasePredict",
       description:
         "Machine-learning system that predicts likely diseases from user-reported symptoms. Flask prediction API with SVC inference, and a modular design that separates the model from application logic.",
